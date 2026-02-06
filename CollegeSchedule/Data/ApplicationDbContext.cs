@@ -2,9 +2,9 @@
 using Microsoft.EntityFrameworkCore;
 namespace CollegeSchedule.Data
 {
-    public class AppDbContext : DbContext
+    public class ApplicationDbContext : DbContext
     {
-        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
+        public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
         {
         }
         public DbSet<Building> Buildings => Set<Building>();
